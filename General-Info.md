@@ -1,2 +1,2 @@
-general information about out project
+general ##information## about out project
 `master`
