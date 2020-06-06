@@ -1,4 +1,1 @@
-**General information about our project
-
-'master'
-markdown
+general information about out project
